@@ -1,0 +1,1 @@
+function c(n,s,a){let t,i,u,r,o;const l=function(){const e=+new Date-r;e<s&&e>0?t=setTimeout(l,s-e):(t=null,o=n.apply(u,i),t||(u=i=null))};return function(...e){return u=this,r=+new Date,t||(t=setTimeout(l,s)),o}}function m(n){return/^[+-]?(0|([1-9]\d*))(\.\d+)?$/g.test(n)}export{c as d,m as i};

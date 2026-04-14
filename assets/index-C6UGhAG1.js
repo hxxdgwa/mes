@@ -1,0 +1,1 @@
+import{_ as o,e as c,c as n,o as s,n as t,h as a}from"./index-DuS0sjU8.js";const r={};function _(i,l){const e=c("svg-icon");return s(),n("div",null,[t(" 表单构建 "),a(e,{"icon-class":"build"})])}const f=o(r,[["render",_]]);export{f as default};
